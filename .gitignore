@@ -1,0 +1,100 @@
+# --- Game data: NEVER commit ---
+# The XAPK/APK, the game's native libraries, any extracted assets, managed DLLs,
+# decompiled game code or game art must never be committed to this repository.
+*.apk
+*.apkm
+*.apks
+*.xapk
+*.obb
+*.so
+*.so.*
+*.dll
+*.dex
+*.smali
+*.class
+*.jar
+*.assets
+*.resource
+*.unity3d
+*.bundle
+*.dat
+*.resS
+*.pvr
+*.astc
+*.etc
+*.ktx
+*.dds
+*.tga
+*.psd
+*.mp3
+*.ogg
+*.wav
+*.flac
+*.mp4
+*.webm
+*.ttf
+*.otf
+*.atlas
+*.fnt
+*.plist
+*.xml.gz
+
+# extracted / decompiled game data (kept outside the repo anyway; belt and braces)
+/extracted/
+/extracted_game/
+/apk/
+/obb/
+/game/
+/decomp/
+/decompiled/
+/analysis_out/
+/ux0/
+/data/
+/globalgamemanagers
+/level0
+/sharedassets*
+/Managed/
+*.cs.decompiled
+
+# --- Build output ---
+/build/
+build-*/
+cmake-build-*/
+*.vpk
+*.velf
+*.self
+*.suprx
+*.skprx
+eboot.bin
+*.o
+*.d
+*.a
+# the SDK stub archives that are intentionally vendored
+!lib/kubridge/libkubridge_stub.a
+!lib/kubridge/libkubridge_stub_weak.a
+
+# --- Editor / OS / Python ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+NUL
+__pycache__/
+*.pyc
+
+# LiveArea art generated from the user's APK: game art, never commit
+/sce_sys_local/
+
+# Signing keys / personal dumps
+signing_key.txt
+*.pem
+*.pk8
+
+# Phase 0 plain-text symbol findings (not binaries; allowed by PLAN section 8)
+!docs/imports_lib*.so.txt
+!docs/exports_lib*.so.txt
+
+# Free fonts shipped for Russian and Chinese text (see extras/fonts/LICENSES.txt)
+!/extras/fonts/DejaVuSans.ttf
+!/extras/fonts/DroidSansFallback.ttf

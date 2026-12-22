@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<familyset>
+    <family>
+        <nameset>
+            <name>sans-serif</name>
+            <name>arial</name>
+            <name>Droid Sans</name>
+        </nameset>
+        <fileset>
+            <file>DejaVuSans.ttf</file>
+        </fileset>
+    </family>
+</familyset>

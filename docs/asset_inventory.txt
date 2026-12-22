@@ -1,0 +1,162 @@
+== Unity 5.3 asset inventory (aggregates only) ==
+asset groups (split chunks reassembled): 4112  raw .resource blobs: 638 (65415904 bytes, 649 chunks)
+SerializedFiles parsed: 3474  meshes=13 verts=0
+
+-- object type counts --
+  Texture2D                    2477
+  MonoBehaviour                1759
+  GameObject                   1235
+  Transform                    1233
+  AudioClip                    651
+  TextAsset                    528
+  BoxCollider                  503
+  MonoScript                   274
+  AudioSource                  113
+  MeshFilter                   84
+  Material                     62
+  CapsuleCollider              48
+  Font                         37
+  Shader                       32
+  MeshRenderer                 22
+  PreloadData                  18
+  RenderSettings               17
+  LightmapSettings             17
+  Camera                       16
+  AudioListener                16
+  GUILayer                     16
+  FlareLayer                   16
+  Mesh                         13
+  CanvasRenderer               2
+  RectTransform                2
+  PlayerSettings               1
+  InputManager                 1
+  TagManager                   1
+  AudioManager                 1
+  ScriptMapper                 1
+  MonoManager                  1
+  GraphicsSettings             1
+  TimeManager                  1
+  DelayedCallManager           1
+  PhysicsManager               1
+  BuildSettings                1
+  QualitySettings              1
+  ResourceManager              1
+  NetworkManager               1
+  MasterServerInterface        1
+  NavMeshProjectSettings       1
+  Physics2DSettings            1
+  UnityAdsManager              1
+  RuntimeInitializeOnLoadManager 1
+  CloudWebServicesManager      1
+  UnityAnalyticsManager        1
+  UnityConnectSettings         1
+  LightProbes                  1
+
+-- Texture2D --
+total payload bytes: 1856233596  streamed (in .resS/.resource via streamdata): 0
+streamdata referenced files: []
+  ARGB32                       count= 1297 bytes=1210674980
+  ATC_RGB4                     count=  776 bytes=160360480
+  RGBA32                       count=  285 bytes=390926404
+  RGBA4444                     count=   44 bytes=2057484
+  RGB24                        count=   42 bytes=87826065
+  DXT1Crunched                 count=   31 bytes=4366296
+  Alpha8                       count=    1 bytes=21845
+  RGB565                       count=    1 bytes=42
+top 25 textures by pixels:
+   3396x2742  ARGB32          37247328B  N_ice_dirt_eat                                     [841f4ba9c02352c4b9f36556f6de12af]
+   4096x2114  RGBA32          34635776B  N_bull_back_crash                                  [cf79e893774a1cd4495e4e0b8f25c48f]
+   4096x2048  RGBA32          33554432B  O_bull_crash                                       [ecf8c54eca5c67f4aba7a7a8cc9fbe7f]
+   4096x2048  ATC_RGB4         8388608B  P_leave                                            [6a731f435c8fe4c44a3ec158b62a538c]
+   3808x1740  ATC_RGB4         6625920B  N_fifi_normal                                      [9756f48ab3d6b7c46b2c60103d81c962]
+   4096x1591  ARGB32          26066944B  N_bike                                             [b80f5631ee753ae4b872c35eb4bbaeca]
+   3496x1750  ARGB32          24472000B  N_picnic_crash                                     [9b82dafc76fdd1c469806d8ea119083a]
+   2328x2495  ARGB32          23233440B  N_seesaw_shovel_crash                              [bc905cefb55a3cf4dbb3e32cdbe64df7]
+   2406x2370  ARGB32          22808880B  N_fallboat                                         [39688e946306ca2418cfe91a2cf8d562]
+   2650x2135  ARGB32          22631000B  N_ski_start                                        [ca5e4f8208cc19a43a220ae17fd266be]
+   1984x2384  ATC_RGB4         4729856B  N_bikecrash                                        [ebc87e1fac134a34a9ad061e8dd38620]
+   2058x2240  ARGB32          18439680B  N_platform_land                                    [a30f07a834807d4498e52b68c4f9a767]
+   2058x2240  ARGB32          18439680B  N_platform_hover                                   [dd5f50deb08c9fa43b4841ced66ee5d3]
+   2120x2168  ATC_RGB4         4596160B  N_bull_crash                                       [749738e0a4d28a84ab066ec3913b27a9]
+   2048x2048  RGBA32          16777216B  O_picnic_leave                                     [5de2d7ce5c783ef4793491749a8366ed]
+   2048x2048  RGBA32          16777216B  O_picnic_enter                                     [8e88fbad9e64b184cb23b7c9f0b3624b]
+   2048x2048  RGBA32          16777216B  O_bull_ride                                        [3ad44cebea930134c8e060dcd9d36bd9]
+   2048x2048  ATC_RGB4         4194304B  boat_rent                                          [070a651c339bbe64fa6767858911618d]
+   1745x2370  ARGB32          16542600B  N_seesaw_crash                                     [9951f6741bf150e40ad1e857992c7a37]
+   3300x1250  ARGB32          16500000B  N_fifi_manip                                       [aa431a1aad476c249b138e75b663ea20]
+   2800x1440  ATC_RGB4         4032000B  N_gonghit                                          [0a9fc85f7e2739d4fa505b195c2ff612]
+   2592x1494  ARGB32          15489792B  N_picnic_leave                                     [fe2509719d2a6064a8f7f838d9c86c8c]
+   1330x2844  ARGB32          15130080B  N_shop_try_octopus                                 [72962cbbde90f93409fbc79064299831]
+   2502x1500  ARGB32          15012000B  N_picnic_enter                                     [0ff40c4ad49e2f94fa695c783b96a4a4]
+   2048x1771  ARGB32          14508032B  fire_fakir_spit                                    [a2f03de5af9f5fb49ad57a8a287a1cec]
+
+-- AudioClip --
+total audio length: 0.76 hours
+compression: {'PCM': 624, 'Vorbis': 27}
+bytes by compression: {'PCM': 51870400, 'Vorbis': 13545504}
+load type: {'CompressedInMemory': 649, 'DecompressOnLoad': 2}
+resource ext: {'.resource': 651}
+channels: {1: 626, 2: 25}  frequencies: {44100: 645, 22050: 6}
+top 20 audio clips by length:
+    216.40s 44100Hz 2ch Vorbis    1319616B load=CompressedInMemory   ingame_ship                                   [eb2c7d4233079904fa34f266e0ab9d56]
+    195.97s 44100Hz 2ch Vorbis    1329024B load=CompressedInMemory   ingame_india                                  [344c77dacd5e7c142a2b03ffea7bfd9a]
+    195.71s 44100Hz 2ch Vorbis    1279456B load=CompressedInMemory   ingame2_fast                                  [sharedassets3.assets[8 parts]]
+    195.71s 44100Hz 2ch Vorbis    1279456B load=CompressedInMemory   ingame2_fast                                  [4ee2a660117576f4ba6d23e9adc45ee1]
+    195.71s 44100Hz 2ch Vorbis    1200160B load=CompressedInMemory   ingame2_slow                                  [sharedassets3.assets[8 parts]]
+    195.71s 44100Hz 2ch Vorbis    1175200B load=CompressedInMemory   ingame2_normal                                [sharedassets3.assets[8 parts]]
+    187.66s 44100Hz 2ch Vorbis    1152256B load=CompressedInMemory   ingame_china                                  [69942bab4000e85498ffb36e6520ddb0]
+    182.91s 44100Hz 2ch Vorbis    1123456B load=CompressedInMemory   ingame1_fast                                  [sharedassets3.assets[8 parts]]
+    182.91s 44100Hz 2ch Vorbis    1105472B load=CompressedInMemory   ingame1_slow                                  [sharedassets3.assets[8 parts]]
+    177.84s 44100Hz 2ch Vorbis    1174944B load=CompressedInMemory   ingame_mexico                                 [faa2d0c9e15a7574cab8caa3bf43e04b]
+     49.74s 44100Hz 2ch Vorbis     298784B load=CompressedInMemory   ambience_sea                                  [218457bf2533e0f41b327b91fe8e68dc]
+     42.16s 44100Hz 2ch Vorbis     261920B load=CompressedInMemory   titel                                         [sharedassets1.assets[5 parts]]
+     42.16s 44100Hz 2ch Vorbis     261920B load=CompressedInMemory   titel                                         [b01753a12b6666e4ab0b22e330b986c2]
+     14.99s 44100Hz 2ch Vorbis      87840B load=CompressedInMemory   jingle_levelstart                             [sharedassets1.assets[5 parts]]
+     14.99s 44100Hz 2ch Vorbis      87840B load=CompressedInMemory   jingle_levelstart                             [496687c2d859f6c44bfbaab95c222383]
+     11.64s 44100Hz 1ch PCM       1026848B load=CompressedInMemory   verybig1                                      [c5ff46511dcd23049923ec642280bdf7]
+      9.62s 44100Hz 1ch PCM        848608B load=CompressedInMemory   verybig3                                      [c9fd6bc6baf3ea140a047bdba0e0aaff]
+      9.38s 44100Hz 2ch Vorbis      51744B load=CompressedInMemory   jingle_success_perfect                        [sharedassets1.assets[5 parts]]
+      9.38s 44100Hz 2ch Vorbis      51744B load=CompressedInMemory   jingle_success_perfect                        [ddd5703cea093004abcd702b8e893212]
+      9.33s 44100Hz 1ch PCM        823360B load=CompressedInMemory   big1                                          [f8f2c5d8a81e1d946a5093cca730a93a]
+
+-- Shader --
+shaders: 32  baked: 32  SubProgramBlob bytes: 97604  GpuProgramID entries: 63
+SubProgram language tags: {'gles': 355, 'gles3': 102}
+shaders (first 60 by blob size):
+  Internal-PrePassCollectShadows                     langs=[gles ,gles3 ] blob=14433 decomp=177784 [unity default resources]
+  Internal-DeferredShading                           langs=[gles ] blob=13609 decomp=179724 [unity_builtin_extra]
+  Camera-DepthNormalTexture                          langs=[gles ,gles3 ] blob=9212 decomp=109532 [unity default resources]
+  Internal-PrePassLighting                           langs=[gles ] blob=8872 decomp=230552 [unity_builtin_extra]
+  Normal-Diffuse                                     langs=[gles ] blob=5732 decomp=53216 [unity_builtin_extra]
+  Internal-SplashShadowReceiver                      langs=[gles ,gles3 ] blob=4469 decomp=23216 [unity default resources]
+  Normal-VertexLit                                   langs=[gles ] blob=3524 decomp=18028 [unity_builtin_extra]
+  Internal-SplashShadowReceiverSimple                langs=[gles ,gles3 ] blob=3427 decomp=13620 [unity default resources]
+  Sprites-Default                                    langs=[gles ,gles3 ] blob=2350 decomp=21072 [unity default resources]
+  Internal-Halo                                      langs=[gles ,gles3 ] blob=2333 decomp=21360 [unity default resources]
+  Internal-CombineDepthNormals                       langs=[gles ,gles3 ] blob=2322 decomp=9332 [unity default resources]
+  Internal-DeferredReflections                       langs=[gles ] blob=2110 decomp=6792 [unity_builtin_extra]
+  Internal-SplashShadowBlur                          langs=[gles ,gles3 ] blob=2096 decomp=16332 [unity default resources]
+  FrameDebuggerRenderTargetDisplay                   langs=[gles ,gles3 ] blob=1962 decomp=15988 [unity default resources]
+  Internal-GUITextureClipText                        langs=[gles ,gles3 ] blob=1926 decomp=5904 [unity default resources]
+  Internal-GUITextureClip                            langs=[gles ,gles3 ] blob=1904 decomp=5836 [unity default resources]
+  Internal-GUITextureBlit                            langs=[gles ,gles3 ] blob=1886 decomp=5820 [unity default resources]
+  Font                                               langs=[gles ,gles3 ] blob=1672 decomp=4844 [unity default resources]
+  Internal-GUITexture                                langs=[gles ,gles3 ] blob=1648 decomp=4736 [unity default resources]
+  Internal-Flare                                     langs=[gles ,gles3 ] blob=1616 decomp=4752 [unity default resources]
+  Internal-BlitCopy                                  langs=[gles ,gles3 ] blob=1526 decomp=4424 [unity default resources]
+  Internal-Colored                                   langs=[gles ,gles3 ] blob=1410 decomp=4168 [unity default resources]
+  Internal-SplashShadowCaster                        langs=[gles ,gles3 ] blob=1291 decomp=3764 [unity default resources]
+  Internal-Clear                                     langs=[gles ,gles3 ] blob=1291 decomp=3764 [unity default resources]
+  Internal-ErrorShader                               langs=[gles ,gles3 ] blob=1222 decomp=3580 [unity default resources]
+  UI-Default                                         langs=[gles ] blob=852 decomp=3232 [unity_builtin_extra]
+  CubeBlend                                          langs=[gles ] blob=824 decomp=2888 [unity_builtin_extra]
+  CubeBlur                                           langs=[gles ] blob=621 decomp=1872 [unity_builtin_extra]
+  CubeCopy                                           langs=[gles ] blob=603 decomp=1672 [unity_builtin_extra]
+  Unlit-Normal                                       langs=[gles ] blob=446 decomp=760 [sharedassets0.assets[11 parts]]
+  Unlit-Alpha                                        langs=[gles ] blob=415 decomp=744 [sharedassets3.assets[8 parts]]
+  UI-DefaultFont                                     langs=[] blob=0 decomp=4 [unity_builtin_extra]
+
+-- errors --
+count: 0
+
+elapsed: 3.8s

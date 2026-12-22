@@ -1,0 +1,269 @@
+== APK zip ==
+apk entries: 94
+  classes.dex                                   comp=8 cs=777805 sz=1964216
+  AndroidManifest.xml                           comp=8 cs=2468 sz=9484
+  resources.arsc                                comp=0 cs=47456 sz=47456
+  lib/armeabi-v7a/libmain.so                    comp=8 cs=15316 sz=33260
+  lib/armeabi-v7a/libmono.so                    comp=8 cs=1099786 sz=3758452
+  lib/armeabi-v7a/libunity.so                   comp=8 cs=6905036 sz=15444976
+
+== zip / OBB ==
+obb entries: 4185 stored=266 deflated=3919 uncompressed=1933020148 compressed=401387394
+obb non-asset entries:
+
+== libmain.so ==
+size=33260 e_flags=0x5000000 e_type=ET_DYN e_machine=EM_ARM
+soname=['libmain.so'] needed=libc.so libm.so libandroid.so liblog.so libstdc++.so libdl.so
+  PT_LOAD RX off=0x0 va=0x0 filesz=0x790c memsz=0x790c align=0x1000
+  PT_LOAD RW off=0x790c va=0x890c filesz=0x350 memsz=0x3bc align=0x1000
+sections: [('.text', '0x2780', '0x4908'), ('.rodata', '0x7258', '0x65e'), ('.data', '0x89fc', '0x1c'), ('.fini_array', '0x8a18', '0x8'), ('.init_array', '0x8a40', '0x4'), ('.bss', '0x8c60', '0x68')]
+relocations: [('.rel.dyn', 29), ('.rel.plt', 113)]
+init_array entries: 1
+dynsym: imports=89 exports=73
+svc candidates (0): 
+kuser helper literal hits: 0
+dlopen name strings: ['libc.so', 'libmono.so', 'libunity.so']
+java descriptor strings found in this lib: 2
+
+== libmono.so ==
+size=3758452 e_flags=0x5000000 e_type=ET_DYN e_machine=EM_ARM
+soname=['libmono.so'] needed=liblog.so libstdc++.so libm.so libc.so libdl.so
+  PT_LOAD RX off=0x0 va=0x0 filesz=0x38e480 memsz=0x38e480 align=0x1000
+  PT_LOAD RW off=0x38f224 va=0x390224 filesz=0x61e4 memsz=0x23bd4 align=0x1000
+sections: [('.text', '0x15e38', '0x2a94a0'), ('.rodata', '0x2c9660', '0xb7008'), ('.fini_array', '0x390c64', '0x8'), ('.data.rel.ro', '0x390c6c', '0xa54'), ('.init_array', '0x3916c0', '0x4'), ('.data', '0x392000', '0x4408'), ('.bss', '0x396408', '0x1d9f0')]
+relocations: [('.rel.dyn', 3284), ('.rel.plt', 246)]
+init_array entries: 1
+dynsym: imports=259 exports=951
+svc candidates (1): 0x10dcf4 svc #0
+kuser helper literal hits: 0
+dlopen name strings: ['libMonoSupportW.so', 'libfam.so', 'libgamin-1.so', 'liboleaut32.so']
+java descriptor strings found in this lib: 0
+
+== libunity.so ==
+size=15444976 e_flags=0x5000000 e_type=ET_DYN e_machine=EM_ARM
+soname=['libunity.so'] needed=libmain.so libmono.so libc.so libm.so libandroid.so libdl.so liblog.so libGLESv2.so libstdc++.so libz.so libEGL.so
+  PT_LOAD RX off=0x0 va=0x0 filesz=0xe87860 memsz=0xe87860 align=0x1000
+  PT_LOAD RW off=0xe88000 va=0xe88000 filesz=0x32480 memsz=0x201960 align=0x1000
+sections: [('.text', '0x47a00', '0xcaf098'), ('.rodata', '0xd3f800', '0x148060'), ('.data', '0xe88140', '0x10178'), ('.fini_array', '0xe982b8', '0x8'), ('.data.rel.ro', '0xea6d10', '0x1195c'), ('.init_array', '0xeb866c', '0x3ec'), ('.bss', '0xeba480', '0x1cf4e0')]
+relocations: [('.rel.dyn', 30831), ('.rel.plt', 575)]
+init_array entries: 251
+dynsym: imports=520 exports=117
+svc candidates (0): 
+kuser helper literal hits: 0
+dlopen name strings: ['libGLESv2.so', 'libOpenSLES.so', 'libc.so', 'libmono.so', 'libunity.so']
+java descriptor strings found in this lib: 43
+
+== libunity.so JNI signature strings ==
+count=110
+  ()F
+  ()I
+  ()J
+  ()Landroid/content/ContentResolver;
+  ()Landroid/content/Intent;
+  ()Landroid/content/SharedPreferences$Editor;
+  ()Landroid/content/pm/PackageManager;
+  ()Landroid/net/NetworkInfo;
+  ()Landroid/os/Bundle;
+  ()Landroid/os/Parcel;
+  ()Landroid/view/Display;
+  ()Landroid/view/Window;
+  ()Landroid/webkit/MimeTypeMap;
+  ()Ljava/io/File;
+  ()Ljava/lang/Class;
+  ()Ljava/lang/ClassLoader;
+  ()Ljava/lang/Object;
+  ()Ljava/lang/String;
+  ()Ljava/util/Iterator;
+  ()Ljava/util/List;
+  ()Ljava/util/Locale;
+  ()Ljava/util/Map;
+  ()Ljava/util/Set;
+  ()V
+  ()Z
+  ()[I
+  (F)V
+  (FFFFDF)V
+  (I)F
+  (I)I
+  (I)J
+  (I)Landroid/media/MediaRouter$RouteInfo;
+  (I)Landroid/view/Display;
+  (I)Landroid/view/InputDevice$MotionRange;
+  (I)Landroid/view/InputDevice;
+  (I)Landroid/view/KeyCharacterMap;
+  (I)Ljava/lang/String;
+  (I)V
+  (I)Z
+  (IFFDI)V
+  (II)F
+  (II)I
+  (II)V
+  (III)I
+  (IIII)[I
+  (ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+  (ILandroid/view/Surface;)V
+  (ILjava/lang/String;)V
+  (ILjava/lang/String;)Z
+  (ILjava/lang/String;[BLjava/util/Map;)V
+  (I[BI)Z
+  (I[BII)V
+  (J)V
+  (JI)V
+  (JILjava/lang/String;)V
+  (JLjava/lang/String;Ljava/lang/String;)V
+  (JLjava/lang/String;Ljava/util/Map;Ljava/lang/String;)V
+  (JLjava/nio/ByteBuffer;)I
+  (JLjava/nio/ByteBuffer;I)Z
+  (Landroid/app/Activity;Ljava/lang/String;ZILjava/lang/String;)V
+  (Landroid/content/ComponentName;)V
+  (Landroid/content/ComponentName;Landroid/os/IBinder;)V
+  (Landroid/content/ContentResolver;Ljava/lang/String;)Ljava/lang/String;
+  (Landroid/content/ContentResolver;Ljava/lang/String;I)I
+  (Landroid/content/Context;)V
+  (Landroid/content/Context;Ljava/lang/String;I)Landroid/content/ComponentName;
+  (Landroid/content/Intent;)V
+  (Landroid/content/Intent;I)Landroid/content/pm/ResolveInfo;
+  (Landroid/content/Intent;Landroid/content/ServiceConnection;I)Z
+  (Landroid/content/ServiceConnection;)V
+  (Landroid/net/Uri;)Landroid/content/Intent;
+  (Landroid/net/Uri;Ljava/lang/String;)Landroid/content/Intent;
+  (Landroid/util/DisplayMetrics;)V
+  (Landroid/view/InputEvent;)Z
+  (Landroid/view/MotionEvent;)Landroid/view/MotionEvent;
+  (Ljava/io/File;)Landroid/net/Uri;
+  (Ljava/lang/Class;)V
+  (Ljava/lang/Object;)I
+  (Ljava/lang/Object;)V
+  (Ljava/lang/Object;)Z
+  (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+  (Ljava/lang/Runnable;)V
+  (Ljava/lang/String;)I
+  (Ljava/lang/String;)Landroid/content/Intent;
+  (Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+  (Ljava/lang/String;)Landroid/net/Uri;
+  (Ljava/lang/String;)Ljava/lang/Object;
+  (Ljava/lang/String;)Ljava/lang/String;
+  (Ljava/lang/String;)V
+  (Ljava/lang/String;)Z
+  (Ljava/lang/String;)[B
+  (Ljava/lang/String;F)F
+  (Ljava/lang/String;F)Landroid/content/SharedPreferences$Editor;
+  (Ljava/lang/String;I)I
+  (Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+  (Ljava/lang/String;I)Landroid/content/SharedPreferences;
+  (Ljava/lang/String;I)Landroid/content/pm/ApplicationInfo;
+  (Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
+  (Ljava/lang/String;I)V
+  (Ljava/lang/String;IIIZII)V
+  (Ljava/lang/String;IZZZZLjava/lang/String;)V
+  (Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+  (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+  (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z
+  (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+  (Ljava/nio/ByteBuffer;)I
+  (Ljava/nio/ByteBuffer;I)I
+  (Z)V
+  ([BLjava/lang/String;)V
+
+== libunity.so Java class descriptors ==
+  Landroid/app/Activity;
+  Landroid/content/ComponentName;
+  Landroid/content/ContentResolver;
+  Landroid/content/Context;
+  Landroid/content/Intent;
+  Landroid/content/ServiceConnection;
+  Landroid/content/SharedPreferences$Editor;
+  Landroid/content/SharedPreferences;
+  Landroid/content/pm/ActivityInfo;
+  Landroid/content/pm/ApplicationInfo;
+  Landroid/content/pm/PackageInfo;
+  Landroid/content/pm/PackageManager;
+  Landroid/content/pm/ResolveInfo;
+  Landroid/media/MediaRouter$RouteInfo;
+  Landroid/net/NetworkInfo;
+  Landroid/net/Uri;
+  Landroid/os/Bundle;
+  Landroid/os/IBinder;
+  Landroid/os/Parcel;
+  Landroid/util/DisplayMetrics;
+  Landroid/view/Display;
+  Landroid/view/InputDevice$MotionRange;
+  Landroid/view/InputDevice;
+  Landroid/view/InputEvent;
+  Landroid/view/KeyCharacterMap;
+  Landroid/view/MotionEvent;
+  Landroid/view/Surface;
+  Landroid/view/Window;
+  Landroid/webkit/MimeTypeMap;
+  Ljava/io/File;
+  Ljava/lang/Class;
+  Ljava/lang/ClassLoader;
+  Ljava/lang/Object;
+  Ljava/lang/Runnable;
+  Ljava/lang/StackTraceElement;
+  Ljava/lang/String;
+  Ljava/lang/reflect/Method;
+  Ljava/nio/ByteBuffer;
+  Ljava/util/Iterator;
+  Ljava/util/List;
+  Ljava/util/Locale;
+  Ljava/util/Map;
+  Ljava/util/Set;
+
+== libunity.so GL/EGL strings: 254 (written to unity_gl_names.txt) ==
+
+== libmono.so env-looking strings ==
+GC_ALL_INTERIOR_POINTERS GC_DONT_GC GC_DUMP_REGULARLY GC_ENABLE_INCREMENTAL GC_FIND_LEAK GC_IGNORE_GCJ_INFO GC_INITIAL_HEAP_SIZE GC_LARGE_ALLOC_WARN_INTERVAL GC_LOOP_ON_ABORT GC_MAXIMUM_HEAP_SIZE GC_NO_BLACKLIST_WARNING GC_NO_RETRY_SIGNALS GC_NPROCS GC_PAUSE_TIME_TARGET GC_PRINT_ADDRESS_MAP GC_PRINT_BACK_HEIGHT GC_PRINT_STATS GC_RETRY_SIGNALS GC_USE_DLL_MAIN GC_base (obj) == (char*)obj - offset GC_debug_gcj_malloc(%ld, 0x%lx) returning NIL ( GC_err_printf clobbered stack GC_init_gcj_malloc: bad index GC_mark_some: bad state GC_printf clobbered stack GC_start_routine HOME LD_PRELOAD MONO_AOT_CACHE MONO_CFG_DIR MONO_CLASS_IS_INTERFACE (class) MONO_CLASS_IS_INTERFACE (ic) MONO_COM MONO_CONFIG MONO_DEBUG MONO_DEBUG_ASSEMBLY_UNLOAD MONO_DISABLE_AIO MONO_EGD_SOCKET MONO_EXTERNAL_ENCODINGS MONO_GAC_PREFIX MONO_GENERIC_SHARING MONO_INLINELIMIT MONO_INLINE_CALLED_METHOD_NAME_LIMIT MONO_INLINE_CALLER_METHOD_NAME_LIMIT MONO_IOMAP MONO_LASTAOT MONO_LOG_LEVEL MONO_LOG_MASK MONO_NO_UNLOAD MONO_OBJDUMP_ARGS MONO_PATH MONO_RTC MONO_STRICT_IO_EMULATION MONO_THREADS_PER_CPU MONO_VALGRIND_LEAK_CHECK MONO_VARINFO (cfg, i)->reg == -1 MONO_VERBOSE_METHOD MONO_XDEBUG TMPDIR
+
+== classes.dex: classes=2119 native methods=49 ==
+  Lbitter/jnibridge/JNIBridge;->delete(J)V
+  Lbitter/jnibridge/JNIBridge;->invoke(J Ljava/lang/Class; Ljava/lang/reflect/Method; [Ljava/lang/Object;)Ljava/lang/Object;
+  Lcom/unity3d/ads/android/unity3d/UnityAdsUnityEngineWrapper;->UnityAdsOnFetchCompleted()V
+  Lcom/unity3d/ads/android/unity3d/UnityAdsUnityEngineWrapper;->UnityAdsOnFetchFailed()V
+  Lcom/unity3d/ads/android/unity3d/UnityAdsUnityEngineWrapper;->UnityAdsOnHide()V
+  Lcom/unity3d/ads/android/unity3d/UnityAdsUnityEngineWrapper;->UnityAdsOnShow()V
+  Lcom/unity3d/ads/android/unity3d/UnityAdsUnityEngineWrapper;->UnityAdsOnVideoCompleted(Ljava/lang/String; I)V
+  Lcom/unity3d/ads/android/unity3d/UnityAdsUnityEngineWrapper;->UnityAdsOnVideoStarted()V
+  Lcom/unity3d/player/NativeLoader;->load(Ljava/lang/String;)Z
+  Lcom/unity3d/player/NativeLoader;->unload()Z
+  Lcom/unity3d/player/ReflectionHelper;->nativeProxyFinalize(I)V
+  Lcom/unity3d/player/ReflectionHelper;->nativeProxyInvoke(I Ljava/lang/String; [Ljava/lang/Object;)Ljava/lang/Object;
+  Lcom/unity3d/player/UnityPlayer;->UnitySendMessage(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)V
+  Lcom/unity3d/player/UnityPlayer;->initJni(Landroid/content/Context;)V
+  Lcom/unity3d/player/UnityPlayer;->nativeActivityIndicatorStyle()I
+  Lcom/unity3d/player/UnityPlayer;->nativeAddVSyncTime(J)V
+  Lcom/unity3d/player/UnityPlayer;->nativeDone()V
+  Lcom/unity3d/player/UnityPlayer;->nativeFile(Ljava/lang/String;)V
+  Lcom/unity3d/player/UnityPlayer;->nativeFocusChanged(Z)V
+  Lcom/unity3d/player/UnityPlayer;->nativeForwardEventsToDalvik(Z)V
+  Lcom/unity3d/player/UnityPlayer;->nativeInitWWW(Ljava/lang/Class;)V
+  Lcom/unity3d/player/UnityPlayer;->nativeInitWebRequest(Ljava/lang/Class;)V
+  Lcom/unity3d/player/UnityPlayer;->nativeInjectEvent(Landroid/view/InputEvent;)Z
+  Lcom/unity3d/player/UnityPlayer;->nativePause()Z
+  Lcom/unity3d/player/UnityPlayer;->nativeRecreateGfxState(I Landroid/view/Surface;)V
+  Lcom/unity3d/player/UnityPlayer;->nativeRender()Z
+  Lcom/unity3d/player/UnityPlayer;->nativeResume()V
+  Lcom/unity3d/player/UnityPlayer;->nativeSetExtras(Landroid/os/Bundle;)V
+  Lcom/unity3d/player/UnityPlayer;->nativeSetInputCanceled(Z)V
+  Lcom/unity3d/player/UnityPlayer;->nativeSetInputString(Ljava/lang/String;)V
+  Lcom/unity3d/player/UnityPlayer;->nativeSetLocation(F F F F D F)V
+  Lcom/unity3d/player/UnityPlayer;->nativeSetLocationStatus(I)V
+  Lcom/unity3d/player/UnityPlayer;->nativeSetTouchDeltaY(F)V
+  Lcom/unity3d/player/UnityPlayer;->nativeSoftInputClosed()V
+  Lcom/unity3d/player/UnityPlayer;->nativeVideoFrameCallback(I [B I I)V
+  Lcom/unity3d/player/UnityWebRequest;->contentLengthCallback(J I)V
+  Lcom/unity3d/player/UnityWebRequest;->downloadCallback(J Ljava/nio/ByteBuffer; I)Z
+  Lcom/unity3d/player/UnityWebRequest;->errorCallback(J I Ljava/lang/String;)V
+  Lcom/unity3d/player/UnityWebRequest;->headerCallback(J Ljava/lang/String; Ljava/lang/String;)V
+  Lcom/unity3d/player/UnityWebRequest;->responseCodeCallback(J I)V
+  Lcom/unity3d/player/UnityWebRequest;->uploadCallback(J Ljava/nio/ByteBuffer;)I
+  Lcom/unity3d/player/WWW;->doneCallback(I)V
+  Lcom/unity3d/player/WWW;->errorCallback(I Ljava/lang/String;)V
+  Lcom/unity3d/player/WWW;->headerCallback(I Ljava/lang/String;)Z
+  Lcom/unity3d/player/WWW;->progressCallback(I F F D I)V
+  Lcom/unity3d/player/WWW;->readCallback(I [B I)Z
+  Lorg/fmod/FMODAudioDevice;->fmodGetInfo(I)I
+  Lorg/fmod/FMODAudioDevice;->fmodProcess(Ljava/nio/ByteBuffer;)I
+  Lorg/fmod/FMODAudioDevice;->fmodProcessMicData(Ljava/nio/ByteBuffer; I)I
+

@@ -1,4 +1,4 @@
-# Status: runs on a real Vita (reported by the owner); test build
+# Status: runs on a real Vita (reported by the owner); v1.0
 
 ## Seen working in Vita3K
 

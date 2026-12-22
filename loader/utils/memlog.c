@@ -15,7 +15,7 @@
 #include <stddef.h>
 
 void memlog(const char *stage) {
-    SceKernelFreeMemorySizeInfo fi;
+    SceKernelFreeMemorySizeInfo fi = { .size = sizeof(fi) };
     int r = sceKernelGetFreeMemorySize(&fi);
     struct mallinfo mi = mallinfo();
     if (r >= 0) {

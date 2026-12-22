@@ -19,7 +19,8 @@ Taken in the Vita3K emulator.
 
 ## Status
 
-Playable in the Vita3K emulator. **Not yet run on a real Vita.** See
+Runs on a real PS Vita (one console so far) and in the Vita3K emulator. This is still a
+test build: speed, long sessions and episodes 3 and later have not been checked. See
 [`PROGRESS.md`](PROGRESS.md) for what was tested and the hardware test list.
 
 ## Controls

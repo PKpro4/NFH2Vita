@@ -18,6 +18,7 @@
 #endif
 
 #define JIT_ALIGN 4096u
+#define JIT_POOL_ADDR 0x9e000000u /* after libunity (0x9c000000 + 17 MB) */
 
 static uintptr_t g_pool_base;
 static size_t g_pool_size;
@@ -54,8 +55,23 @@ int jit_pool_init(size_t size) {
     }
     base = (uintptr_t) vm;
 #else
+    /* kubridge always reads the options: NULL gives 0x80022005 on hardware.
+     * First at a fixed address, as so_util does; then anywhere. */
+    SceKernelAllocMemBlockKernelOpt opt;
+    memset(&opt, 0, sizeof(opt));
+    opt.size = sizeof(opt);
+    opt.attr = 0x1;
+    opt.field_C = JIT_POOL_ADDR;
     SceUID uid = kuKernelAllocMemBlock("nfh2_jit", SCE_KERNEL_MEMBLOCK_TYPE_USER_RW,
-                                       (SceSize) size, NULL);
+                                       (SceSize) size, &opt);
+    if (uid < 0) {
+        l_warn("[P3] jit pool: fixed address refused (0x%08x), trying any", (unsigned) uid);
+        opt.attr = 0;
+        opt.field_C = 0;
+        uid = kuKernelAllocMemBlock("nfh2_jit", SCE_KERNEL_MEMBLOCK_TYPE_USER_RW, (SceSize) size, &opt);
+    }
+    if (uid < 0)
+        uid = sceKernelAllocMemBlock("nfh2_jit", SCE_KERNEL_MEMBLOCK_TYPE_USER_RW, (SceSize) size, NULL);
     if (uid < 0) {
         l_error("[P3] jit pool: kuKernelAllocMemBlock(%u) failed: 0x%08x",
                 (unsigned) size, (unsigned) uid);

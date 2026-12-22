@@ -18,6 +18,8 @@
 #include <psp2/kernel/clib.h>
 #include <psp2/kernel/threadmgr.h>
 #include <so_util/so_util.h>
+#include <string.h>
+#include "reimpl/jit.h"
 
 extern so_module so_mod_mono;
 extern so_module so_mod_unity;
@@ -29,18 +31,22 @@ void crashlog_install(void) {
     l_warn("crashlog: disabled in the Vita3K build (no kubridge exception handlers)");
 }
 #else
-static char g_buf[1536];
+static char g_buf[3072];
 
 static void where(char *out, size_t n, uint32_t addr) {
     const so_module *mods[2] = {&so_mod_mono, &so_mod_unity};
     const char *names[2] = {"libmono.so", "libunity.so"};
     for (int i = 0; i < 2; i++) {
         uintptr_t base = mods[i]->load_addr;
-        uintptr_t end = mods[i]->text_base + mods[i]->text_size + 0x2000000;
+        uintptr_t end = mods[i]->text_base + mods[i]->text_size;
         if (base && addr >= base && addr < end) {
             sceClibSnprintf(out, n, "%s+0x%x", names[i], (unsigned) (addr - base));
             return;
         }
+    }
+    if (jit_pool_contains((const void *) (uintptr_t) addr)) {
+        sceClibSnprintf(out, n, "C# code 0x%x", (unsigned) addr);
+        return;
     }
     if (addr >= 0x81000000u && addr < 0x81400000u) {
         sceClibSnprintf(out, n, "eboot+0x%x", (unsigned) (addr - 0x81000000u));
@@ -54,6 +60,7 @@ static void crash_handler(KuKernelExceptionContext *c) {
     where(pcw, sizeof(pcw), c->pc);
     where(lrw, sizeof(lrw), c->lr);
     SceKernelThreadInfo ti;
+    memset(&ti, 0, sizeof(ti));
     ti.size = sizeof(ti);
     const char *tname = "?";
     if (sceKernelGetThreadInfo(sceKernelGetThreadId(), &ti) >= 0)
@@ -66,13 +73,15 @@ static void crash_handler(KuKernelExceptionContext *c) {
         tname, (unsigned) c->pc, pcw, (unsigned) c->lr, lrw, (unsigned) c->FAR, (unsigned) c->FSR,
         c->r0, c->r1, c->r2, c->r3, c->r4, c->r5, c->r6, c->r7,
         c->r8, c->r9, c->r10, c->r11, c->r12, c->sp, c->SPSR);
-    /* Stack words that look like code addresses inside the loaded modules. */
+    /* Stack words that look like code addresses (the game's code is ARM, so
+     * they are even). Stay inside this thread's stack. */
+    uintptr_t top = (uintptr_t) ti.stack + ti.stackSize;
     const uint32_t *sp = (const uint32_t *) c->sp;
     int found = 0;
-    for (int i = 0; i < 256 && found < 12 && n < (int) sizeof(g_buf) - 80; i++) {
+    for (int i = 0; i < 512 && found < 20 && (uintptr_t) (sp + i + 1) <= top && n < (int) sizeof(g_buf) - 80; i++) {
         char w[48];
         where(w, sizeof(w), sp[i]);
-        if (w[0] != '?' && (sp[i] & 1)) {
+        if (w[0] != '?') {
             n += sceClibSnprintf(g_buf + n, sizeof(g_buf) - n, "[fatal]   stack[%d]=0x%08x (%s)\n", i, (unsigned) sp[i], w);
             found++;
         }

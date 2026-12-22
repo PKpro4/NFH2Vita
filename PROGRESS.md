@@ -1,4 +1,4 @@
-# Status: playable in the Vita3K emulator; never run on a real Vita
+# Status: runs on a real Vita (reported by the owner); test build
 
 ## Seen working in Vita3K
 
@@ -9,11 +9,16 @@
 * Menu text in English, French, Russian and Chinese.
 * Garbage collection; longest session about 9,300 frames.
 
-## Not tested
+## On a real Vita (22 December 2026)
 
-* **Everything on a real Vita**: kubridge memory, JIT code with real caches, real memory limits, speed.
+* First run stopped at the JIT pool: `kuKernelAllocMemBlock` returned 0x80022005 because the options
+  pointer was NULL. The LiveArea was ignored because of wrong template attributes. Both fixed.
+* Second run, with the fixes: works, as reported by the owner. No log was read from that run.
+
+## Not checked
+
+* On the Vita: frame rate, free memory, sleep and resume, sessions over a few minutes.
 * Episodes 3 and later. Some use single images of up to 37 MB, so memory there is the main risk.
-* Sleep/resume, front touch with several fingers, sessions over a few minutes.
 
 ## Known oddities
 

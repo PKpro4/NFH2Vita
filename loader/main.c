@@ -47,7 +47,7 @@ static void log_heartbeat(unsigned frames) {
         used_fn = (fn_hs) so_symbol(&so_mod_mono, "mono_gc_get_used_size");
     size_t heap_kb = heap_fn ? heap_fn() / 1024 : 0;
     size_t used_kb = used_fn ? used_fn() / 1024 : 0;
-    SceKernelFreeMemorySizeInfo mem;
+    SceKernelFreeMemorySizeInfo mem = { .size = sizeof(mem) };
     memset(&mem, 0, sizeof(mem));
     mem.size = sizeof(mem);
     sceKernelGetFreeMemorySize(&mem);

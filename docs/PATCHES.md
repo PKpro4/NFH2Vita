@@ -100,7 +100,7 @@ technically possible. It is recorded only as a fallback; it is **not planned** i
 |---|---|
 | Where | `loader/reimpl/mem.c` (`mmap`/`munmap`), `loader/reimpl/jit.c`, `loader/main.c` |
 | What | `mmap(..., PROT_EXEC, ...)` with `addr == NULL` returns a bump-allocated chunk from a 32 MB pool (`NFH2_JIT_POOL_SIZE`) created at startup by `jit_pool_init()`. The pool is zeroed, 16-byte aligned, never recycled. `munmap` of a pool pointer is a no-op; non-exec mappings use the heap. |
-| Hardware path | `kuKernelAllocMemBlock("nfh2_jit", USER_RW, size, NULL)` + `kuKernelMemProtect(ptr, size, READ|WRITE|EXEC)`; failure aborts startup with a clear error dialog. |
+| Hardware path | `kuKernelAllocMemBlock("nfh2_jit", USER_RW, size, &opt)` at 0x9e000000 (NULL options fail on hardware with 0x80022005) + `kuKernelMemProtect(ptr, size, READ|WRITE|EXEC)`; failure aborts startup with a clear error dialog. |
 | Vita3K path | `-DNFH2_VITA3K=ON` uses `malloc(size)` (Vita3K does not emulate the kubridge calls). |
 | Reason | Newlib `mmap` is `malloc` and the Vita has no user-mode per-page permission model, so a heap allocation is non-executable; Mono's JIT needs executable memory. |
 | Evidence | `libmono.so` imports `mmap`/`mprotect`/`munmap` and emits code through them; `so_util.c` uses the same `kuKernelAllocMemBlock(opt.field_C)` + `kuKernelMemProtect` pattern for its patch arena. `loader/reimpl/jit.c` logs `[P3] jit pool ready: base=... size=32 MB (RWX)`. |
@@ -120,7 +120,8 @@ technically possible. It is recorded only as a fallback; it is **not planned** i
 | Rejected alternative | Leaving `pthread_getattr_np` returning `ENOSYS`: Boehm falls back to `GetCurrentThreadStackBase` heuristics that do not work for newlib pthreads. |
 | Rejected alternative | Patching libmono to disable the hooks: hook_arm leaves original bytes in the loader and restores them around each call; no game binary bytes are modified beyond the same in-memory trampoline used by P1. |
 
-All entries below: seen working in Vita3K only, **never run on a real Vita**.
+All entries below were developed in Vita3K. The whole set has since run on one real Vita; the
+measurements quoted here are from the emulator.
 
 ## P9 - cooperative stop-the-world for Mono's Boehm GC
 

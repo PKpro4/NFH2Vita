@@ -7,6 +7,16 @@ game and supplies the Android runtime layers (bionic libc, JNI, EGL/GLES via
 vitaGL, audio, input). Unity's Mono JIT is the hard part of this port; see
 [`docs/ANALYSIS.md`](docs/ANALYSIS.md).
 
+## Screenshots
+
+Taken in the Vita3K emulator.
+
+| | |
+|---|---|
+| ![Title screen](docs/screenshots/title.jpg) | ![Main menu](docs/screenshots/menu.jpg) |
+| ![Episode 1, on the ship](docs/screenshots/ship.jpg) | ![Episode 2, the beach](docs/screenshots/beach.jpg) |
+| ![Episode 2, above the beach](docs/screenshots/china.jpg) | ![Pause menu](docs/screenshots/pause.jpg) |
+
 ## Status
 
 Playable in the Vita3K emulator. **Not yet run on a real Vita.** See
@@ -47,7 +57,7 @@ file back when reporting a problem on hardware.
   and build docs, original neutral placeholder LiveArea art (`sce_sys/`).
 * **Also contains**: two free fonts for Russian and Chinese text (`extras/fonts/`).
 * **Never contains**: game `.so` files, APK/XAPK, OBB, extracted or decompiled
-  game assets, managed DLLs, game art. All game data comes from the user's own
+  game assets, managed DLLs. Apart from the screenshots, no game art. All game data comes from the user's own
   copy. `.gitignore` enforces this before the first commit.
 
 ## Build
@@ -96,7 +106,7 @@ PROGRESS.md         phase-by-phase status, untested hardware items, blockers
 
 Unofficial, non-commercial fan project, not affiliated with or endorsed by THQ Nordic.
 Neighbours from Hell and its artwork are © their owners. The source contains no game code or
-assets; the icon and LiveArea pictures in the release VPKs are the game's own artwork. You must own
+assets apart from screenshots; the icon and LiveArea pictures in the release VPKs are the game's own artwork. You must own
 the game to use this port.
 
 The loader is under the MIT licence ([`LICENSE`](LICENSE)). Libraries in `lib/` keep their own
